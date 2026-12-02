@@ -3,8 +3,8 @@ class Divan < Formula
 
   desc "Search and write markdown knowledge-base repos from one command"
   homepage "https://github.com/tnunamak/divan"
-  url "https://files.pythonhosted.org/packages/6b/34/96078782a9936d4998227c3b73685f54ffc21f5c0b6726d93a613904dd58/divan_cli-0.2.1.tar.gz"
-  sha256 "662b63685193c38368cf1c093bbfa78f345204da8ccf185a0ef4069caa26348b"
+  url "https://files.pythonhosted.org/packages/08/59/4f77da8db0c8ee00bc2c62365bd2e59455555835b2dba93d5b94de930ab4/divan_cli-0.2.2.tar.gz"
+  sha256 "98ce2ee0b4e2a22feb81422980d606a2dfcc05138b2f09fb4efba444fb70712b"
   license "Apache-2.0"
 
   depends_on "python@3.13"
